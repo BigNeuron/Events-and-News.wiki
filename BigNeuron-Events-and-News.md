@@ -2,6 +2,8 @@ A short list of recent events and news of the BigNeuron project.
 
 * [March 2016] BigNeuron to be highlighted at APS'2016 Annual Meeting, Baltimore, USA in the session "Large Scale Neuroscience Projects". (http://meetings.aps.org/Meeting/MAR16/Session/B12)
 
+* [Feb 2016] BigNeuron released the first set of 2000 single neuron image stacks for developing better tracing algorithms (https://github.com/BigNeuron/Data/releases/tag/data_v1.0_first2000). These datasets are fruitfly neurons and were originally from flycircuit database. The data have been standardized using the protocol (http://alleninstitute.org/bigneuron/data/) and shared with targeted developers in 2015. Now the datasets are completely open subject to the license terms at http://alleninstitute.org/bigneuron/participate/ .
+
 * [Jan 2016] BigNeuron finished a successful visualization and analysis hackathon at Imperial College London's Data Science Institute (http://www3.imperial.ac.uk/newsandeventspggrp/imperialcollege/engineering/datascienceinstitute/eventssummary/event_4-12-2015-16-35-42). 20+ people from 7 countries attended this intensive event. Event was cosponsored by ICL, HBP, and Allen Institute.
 
 * [Jan 2016] News about the BigNeuron Visualization and Data Analysis hackathon held at the Oak Ridge National Lab, Nov 2015. https://www.olcf.ornl.gov/2016/01/05/bigneuron-hackathon-branches-out-at-olcf/
