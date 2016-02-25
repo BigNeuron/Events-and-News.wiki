@@ -2,6 +2,8 @@ A short list of recent events and news of the BigNeuron project.
 
 * [March 2016] BigNeuron to be highlighted at APS'2016 Annual Meeting, Baltimore, USA in the session "Large Scale Neuroscience Projects". (http://meetings.aps.org/Meeting/MAR16/Session/B12)
 
+* [Feb 24, 2016] The BigNeuron project published a new paper "Reconstructing the brain: from image stacks to neuron synthesis" (http://link.springer.com/article/10.1007%2Fs40708-016-0041-7), describing a very large scale generation and use of the BigNeuron data and tools.
+
 * [Feb 5, 2016] The list of 31 ported algorithms in BigNeuron is released. (https://github.com/BigNeuron/BigNeuron-Wiki/wiki/Neuron-Reconstruction-Algorithms)
 
 * [Feb 3, 2016] BigNeuron released the first set of 2000 single neuron image stacks for developing better tracing algorithms (https://github.com/BigNeuron/Data/releases/tag/data_v1.0_first2000). These datasets are fruitfly neurons and were originally from flycircuit database. The data have been standardized using the protocol (http://alleninstitute.org/bigneuron/data/) and shared with targeted developers in 2015. Now the datasets are completely open subject to the license terms at http://alleninstitute.org/bigneuron/participate/ .
