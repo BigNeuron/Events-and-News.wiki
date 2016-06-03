@@ -4,7 +4,7 @@ A short list of recent events and news of the BigNeuron project.
 
 * [May 27, 2016] BigNeuron hackathon at University of Cambridge in 2015 has led to a newly accepted paper by Paulo Castro Aguiar group in the journal Neuroinformatics. This work has the title "N3DFix: An algorithm for automatic removal of swelling artifacts in neuronal reconstructions". 
 
-* [April, 2016] BigNeuron project published a new paper on neuron reconstruction by Tom Cai's group from University of Sydney, the title of the work is "Rivulet: 3D neuron morphology tracing with iterative back-tracking". 
+* [April, 2016] BigNeuron project published a new paper on neuron reconstruction by Tom Cai's group from University of Sydney, the title of the work is "Rivulet: 3D neuron morphology tracing with iterative back-tracking" (http://link.springer.com/article/10.1007%2Fs12021-016-9302-0). 
 
 * [March 16, 2016] BigNeuron to be highlighted at APS'2016 Annual Meeting, Baltimore, USA in the session "Large Scale Neuroscience Projects". (http://meetings.aps.org/Meeting/MAR16/Session/B12)
 
