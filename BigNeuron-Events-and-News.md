@@ -1,6 +1,6 @@
 A short list of recent events and news of the BigNeuron project.
 
-* [Oct 15, 2016] BigNeuron held a special session spanning a full day at the BIH'16 conference, Omaha. In the morning 10 short talks were presented and in the afternoon 10 live demos were shown by the BigNeuron participants.  
+* [Oct 15, 2016] BigNeuron held a special session spanning a full day at the [BIH'16](http://wibih.unomaha.edu/bih), Omaha. In the morning 10 short talks were presented and in the afternoon 10 live demos were shown by the BigNeuron participants.  
 
 * [May 28, 2016] BigNeuron held an exciting Big Neuroscience data workshop at Southeast University, China on May 27-28, 2016. 130+ people attended the meeting which featured a number of presentations from experts in China, Japan, Australia, Singapore, and USA. 
 
