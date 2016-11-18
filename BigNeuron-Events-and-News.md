@@ -1,5 +1,7 @@
 A short list of recent events and news of the BigNeuron project.
 
+* [Nov 14, 2016] The UltraTracer paper developed out of the BigNeuron project, was online at http://biorxiv.org/content/early/2016/11/14/087726 . This paper describes the first of its kind to trace/reconstruct arbitrarily large 3D image volume (e.g. with hundreds of billions of voxels) with any base tracer, effectively! 
+
 * [Nov 12-16, 2016] BigNeuron project and a number of tools were highlighted at #sfn16, the largest neurosciences annual conference at San Diego! 
  
 * [Nov 2, 2016] The bench testing reconstructions of almost 8000 reconstructions for gold166 datasets have been released ( https://github.com/BigNeuron/Data/releases/tag/gold166_bt_v1.0 ).
