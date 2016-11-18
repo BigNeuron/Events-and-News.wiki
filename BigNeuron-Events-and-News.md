@@ -1,5 +1,7 @@
 A short list of recent events and news of the BigNeuron project.
 
+* [Nov 12-16, 2016] BigNeuron project and a number of tools were highlighted at #sfn16, the largest neurosciences annual conference at San Diego! 
+ 
 * [Nov 2, 2016] The bench testing reconstructions of almost 8000 reconstructions for gold166 datasets have been released ( https://github.com/BigNeuron/Data/releases/tag/gold166_bt_v1.0 ).
  
 * [Oct 15, 2016] BigNeuron held a special session spanning a full day at the [BIH'16](http://wibih.unomaha.edu/bih), Omaha. In the morning 10 short talks were presented and in the afternoon 10 live demos were shown by the BigNeuron participants.  
