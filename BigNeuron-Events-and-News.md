@@ -1,5 +1,11 @@
 A short list of recent events and news of the BigNeuron project.
 
+* [Feb 28, 2017] The UltraTracer paper based on BigNeuron tools is in press in Nature Methods [http://biorxiv.org/content/early/2016/11/14/087726].
+
+* [Feb 5, 2017] An ensemble neuron tracer by Wang et al, is published in Neuroinformatics [http://link.springer.com/article/10.1007/s12021-017-9325-1].
+
+* [Jan 30, 2017] The neuron tip detection paper by Liu et al was published in Pattern Recognition [http://www.sciencedirect.com/science/article/pii/S0031320317300511].
+ 
 * [Nov 14, 2016] The UltraTracer paper developed out of the BigNeuron project, was online at http://biorxiv.org/content/early/2016/11/14/087726 . This paper describes the first of its kind to trace/reconstruct arbitrarily large 3D image volume (e.g. with hundreds of billions of voxels) with any base tracer, effectively! 
 
 * [Nov 12-16, 2016] BigNeuron project and a number of tools were highlighted at #sfn16, the largest neurosciences annual conference at San Diego! 
