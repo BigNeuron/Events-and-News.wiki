@@ -1,6 +1,10 @@
 A short list of recent events and news of the BigNeuron project.
 
-* [Feb 28, 2017] The UltraTracer paper based on BigNeuron tools is in press in Nature Methods [http://biorxiv.org/content/early/2016/11/14/087726].
+* [March 31, 2017] The UltraTracer paper based on BigNeuron tools is published in Nature Methods [http://www.nature.com/nmeth/journal/v14/n4/full/nmeth.4233.html and http://biorxiv.org/content/early/2016/11/14/087726].
+
+* [March 30, 2017] The NeuronAssembler is published in Brain Informatics [https://link.springer.com/article/10.1007/s40708-017-0063-9].
+
+* [March 29, 2017] The M-MAST paper is published in BMC Bioinformatics by J. Wan and Ni. Zhong et al. [https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-017-1597-9]
 
 * [Feb 5, 2017] An ensemble neuron tracer by Wang et al, is published in Neuroinformatics [http://link.springer.com/article/10.1007/s12021-017-9325-1].
 
