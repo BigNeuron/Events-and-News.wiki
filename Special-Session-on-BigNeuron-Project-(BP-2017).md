@@ -37,7 +37,7 @@ Authors should submit their abstract with a word limit of 500 words using our [o
 
 Session Chairs 
 
-[Zhi Zhou, Ph.D. ](https://alleninstitute.org/what-we-do/brain-science/about/team/staff-profiles/zhi-zhou/)\n
+[Zhi Zhou, Ph.D. ](https://alleninstitute.org/what-we-do/brain-science/about/team/staff-profiles/zhi-zhou/)  
 Allen Institute for Brain Science 
 Email: alan DOT zhizhou AT gmail DOT com
 
