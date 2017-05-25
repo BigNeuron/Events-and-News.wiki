@@ -35,7 +35,7 @@ Authors should submit their abstract with a word limit of 500 words using our [o
 
 **•    Main Conference: November 16-18, 2017**
 
-Session Chairs
+Session Chairs 
 Zhi Zhou, Ph.D. 
 Allen Institute for Brain Science
 Email: alan DOT zhizhou AT gmail DOT com
