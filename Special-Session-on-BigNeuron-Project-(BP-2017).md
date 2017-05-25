@@ -1,8 +1,10 @@
+Call For Abstract
+
 Special Session on BigNeuron Project (BP 2017)
 
 November 16-18, 2017 in Beijing, China
 
-Submission Deadline: July 1, 2017
+Submission Deadline: ****July 1, 2017****
 --------------------------------------------------------------------------------------
 About 2017 International Conference on Brain Informatics (BI 2017)
 http://bii.ia.ac.cn/bi-2017/index.html
@@ -23,12 +25,15 @@ The topics include, but are not limited to:
 •    Large-scale  morphology data analysis
 •    Morphological cell type classifications
 
-Authors should submit their abstract with a word limit of 500 words using our online submission system. Accepted abstract submissions will be included in the conference program, and will be published as a single, collective proceedings volume.
+Authors should submit their abstract with a word limit of 500 words using our [online submission system](https://wi-lab.com/cyberchair/2017/bi17/scripts/submit.php?subarea=S09&undisplay_detail=1&wh=/cyberchair/2017/bi17/scripts/ws_submit.php). Accepted abstract submissions will be included in the conference program, and will be published as a single, collective proceedings volume.
 
-Important Dates
-•    Submission of Abstracts: July 1, 2017
-•    Notification of Abstract Acceptance: July 10, 2017
-•    Main Conference: November 16-18, 2017
+**Important Dates**
+
+**•    Submission of Abstracts: July 1, 2017**
+
+**•    Notification of Abstract Acceptance: July 10, 2017**
+
+**•    Main Conference: November 16-18, 2017**
 
 Session Chairs
 Zhi Zhou, Ph.D. 
