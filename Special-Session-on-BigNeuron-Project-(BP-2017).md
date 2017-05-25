@@ -38,12 +38,10 @@ Authors should submit their abstract with a word limit of 500 words using our [o
 Session Chairs 
 
 [Zhi Zhou, Ph.D. ](https://alleninstitute.org/what-we-do/brain-science/about/team/staff-profiles/zhi-zhou/)  
-Allen Institute for Brain Science 
-Email: alan DOT zhizhou AT gmail DOT com
+Allen Institute for Brain Science  
+Email: alan DOT zhizhou AT gmail DOT com  
 
 
-[Min Liu, Ph.D. ](http://eeit.hnu.edu.cn/index.php/dsce/dcse-adjunct-professor/107-2013-12-16-23-58-07)
-
-Hunan University
-
-Email: liu_min AT hnu DOT edu DOT cn
+[Min Liu, Ph.D. ](http://eeit.hnu.edu.cn/index.php/dsce/dcse-adjunct-professor/107-2013-12-16-23-58-07)  
+Hunan University  
+Email: liu_min AT hnu DOT edu DOT cn  
